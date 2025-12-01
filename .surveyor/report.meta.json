@@ -1,0 +1,45 @@
+{
+  "root": "/srv/lattice",
+  "shadowDir": ".surveyor",
+  "generatedAt": "2025-11-30T23:50:20.115Z",
+  "version": "unknown",
+  "gitCommit": "f1b3c02",
+  "files": [
+    "README.md",
+    "app/layout.tsx",
+    "app/page.tsx",
+    "eslint.config.mjs",
+    "next.config.ts",
+    "package.json",
+    "pnpm-lock.yaml",
+    "postcss.config.mjs",
+    "tsconfig.json"
+  ],
+  "fileMap": {
+    "app/layout.tsx": {
+      "imports": [
+        "next",
+        "next/font/google",
+        "./globals.css"
+      ],
+      "exports": [
+        "metadata",
+        "default"
+      ]
+    },
+    "app/page.tsx": {
+      "imports": [],
+      "exports": [
+        "default"
+      ]
+    },
+    "next.config.ts": {
+      "imports": [
+        "next"
+      ],
+      "exports": [
+        "default"
+      ]
+    }
+  }
+}
